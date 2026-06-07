@@ -1,0 +1,155 @@
+# ============================================
+# ENVIRONMENT VARIABLES & SECRETS
+# ============================================
+# .env files contain API keys, endpoints, and credentials.
+# NEVER commit these to version control.
+.env
+.env.local
+.env.*.local
+
+# ============================================
+# VIRTUAL ENVIRONMENT
+# ============================================
+# The venv1 directory is the project's Python virtual environment.
+# It is machine-specific and should be recreated via requirements.txt.
+venv1/
+env/
+venv/
+.venv/
+ENV/
+
+# ============================================
+# DEEPEVAL CACHE, LOGS & ARTIFACTS
+# ============================================
+# .deepeval/ contains:
+#   - Evaluation run logs (may contain sensitive URLs, run IDs)
+#   - Cached metric results
+#   - Telemetry data
+#   - Configuration overrides
+.deepeval/
+.deepeval
+.continue
+
+# ============================================
+# PYTHON COMPILED FILES & CACHE
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+develop-eggs/
+downloads/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.manifest
+*.spec
+
+# ============================================
+# JUPYTER NOTEBOOK ARTIFACTS
+# ============================================
+# Jupyter checkpoint files (auto-saves)
+.ipynb_checkpoints/
+
+# Notebook metadata that may contain local paths
+# Uncomment the line below if you want to strip notebook outputs
+# (notebook outputs may contain sensitive data like printed API keys)
+# *.ipynb
+
+# ============================================
+# IDE & EDITOR SETTINGS
+# ============================================
+# VS Code
+.vscode/
+*.code-workspace
+*.sublime-workspace
+
+# VS Code settings (keep if you want, but machine-specific)
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+
+# PyCharm / JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ============================================
+# OS-SPECIFIC FILES
+# ============================================
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.DS_Store?
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ============================================
+# PYTHON PACKAGE LOCK FILES
+# ============================================
+# These are auto-generated and platform-specific
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ============================================
+# JUPYTER KERNEL SPECS (Auto-registered)
+# ============================================
+# Kernel specs are registered system-wide, no need to commit
+.local/share/jupyter/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+.tox/
+
+# ============================================
+# LARGE BINARY / MODEL FILES
+# ============================================
+# Avoid committing large model files or datasets
+*.bin
+*.pt
+*.pth
+*.pkl
+*.h5
+*.keras
+*.onnx
+data/raw/
+data/processed/
+
+# ============================================
+# LOGS & TEMPORARY FILES
+# ============================================
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
